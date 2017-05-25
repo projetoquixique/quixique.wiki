@@ -1,1 +1,1 @@
-Welcome to the quixique wiki!
+Visite as páginas ao lado :)
