@@ -6,6 +6,6 @@
 
 ### Se desejar remover todas as alterações e commits locais, recupere o histórico mais recente da branch desejada no servidor e aponte para sua branch
 
-   $ git fetch origin
+    $ git fetch origin
 
-   $ git reset --hard origin/<branch-local>
+    $ git reset --hard origin/<branch-local>
