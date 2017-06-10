@@ -3,7 +3,11 @@ Para isso, basta servir o projeto com a flag --host 0.0.0.0 (substitua os zeros 
 
 Exemplo:
 
-(no computador, ao servir) ng serve --host 192.168.0.4
+(no computador, ao servir) 
 
-(no outro dispositivo, acessar) 192.168.0.4:4200 
+    ng serve --host 192.168.0.4
+
+(no outro dispositivo, acessar) 
+
+    192.168.0.4:4200 
 
