@@ -9,3 +9,10 @@
     $ git fetch origin
 
     $ git reset --hard origin/<branch-local>
+
+### Ao fazer push se obtiver o erro: fatal: The remote end hung up unexpectedly executar o comando
+
+    $ git config http.postBuffer 524288000
+
+    $ git push origin <branch remota>
+
